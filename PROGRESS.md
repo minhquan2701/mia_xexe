@@ -8,10 +8,12 @@
 - Built the 5-tab skeleton with the pink theme: Home, Chat, Map, Dog, Us (Chat/Map/Dog/Us are placeholders for now)
 - Added `Theme.swift` (color palette + reusable placeholder screen) and `Models.swift` (plain Swift structs matching SPEC.md section 5 — not wired to Firebase yet)
 - Downloading the iOS 18.4 Simulator runtime (Xcode 16.3's bundled SDK needs it; only 17.5 was installed) so `Cmd+R` will work in Xcode
+- Added camera capture to the Home tab: a "Take a photo" button opens the iPhone camera, shows a preview with Retake/Send, and the camera usage permission string is wired into the project settings. Verified it compiles with `xcodebuild`. Camera doesn't work on the Simulator (no hardware camera) — the button shows a friendly alert there and needs a real iPhone to actually test taking a photo. The "Send" button currently just shows a placeholder message, since there's no partner account or Firebase yet to send to.
 
 ## Next — needs you
 - Once the simulator runtime finishes downloading: open Xcode, pick an iPhone simulator from the device dropdown, hit Run, confirm you see the 5 tabs with the pink Home screen
-- After that's confirmed: create the Firebase project (needs your Google login + accepting a few console prompts) — this is the next thing I can't do for you
+- Try "Take a photo" on a real iPhone (not the Simulator) to confirm the camera opens and takes a photo
+- After that's confirmed: create the Firebase project (needs your Google login + accepting a few console prompts) — this is the next thing I can't do for you. That unlocks real sending to your partner.
 
 ## Notes / decisions
 - Using temporary Firebase email login instead of Sign in with Apple until the paid Apple Developer Program ($99/yr) is purchased. Must switch before Milestone 4 (push notifications need the paid account regardless).
