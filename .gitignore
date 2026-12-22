@@ -14,12 +14,16 @@ xcuserdata/
 *.xcuserstate
 .swiftpm/
 
-# Firebase secrets (do not commit real config files)
-GoogleService-Info.plist
-firebase-debug.log
-.firebase/
-functions/node_modules/
-functions/.env
+# Supabase config (keep project URL/key out of git even though they're not
+# technically secret — avoids any confusion, same spirit as the rule below)
+SupabaseConfig.swift
 
 # Dependency folders
 Pods/
+
+# Web app (Vite)
+web/node_modules/
+web/dist/
+web/.env
+web/.env.local
+
